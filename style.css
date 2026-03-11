@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+.subtitle {
+    margin-top: -0.5rem;
+    color: #94a3b8;
+}
+
+.panel {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin: 0.75rem 0 0.4rem;
+    font-weight: 600;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0b1220;
+    color: #f8fafc;
+    padding: 0.65rem 0.75rem;
+    font-size: 1rem;
+}
+
+button {
+    margin-top: 1rem;
+    border: none;
+    background: #22c55e;
+    color: #052e16;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: #cbd5e1;
+    color: #0f172a;
+}
+
+.board {
+    margin-bottom: 1rem;
+}
+
+.row {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 0.4rem;
+    flex-wrap: nowrap;
+}
+
+.cell {
+    width: 2.3rem;
+    height: 2.3rem;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 1px solid #334155;
+}
+
+.cell.empty {
+    background: #1f2937;
+    color: transparent;
+}
+
+.cell.correct {
+    background: #22c55e;
+    color: #052e16;
+    border-color: #22c55e;
+}
+
+.cell.present {
+    background: #eab308;
+    color: #422006;
+    border-color: #eab308;
+}
+
+.cell.absent {
+    background: #64748b;
+    color: #f8fafc;
+    border-color: #64748b;
+}
+
+.message {
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin: 0.8rem 0;
+}
+
+.message.error {
+    background: #7f1d1d;
+}
+
+.message.success {
+    background: #14532d;
+}
+
+.message.notice {
+    background: #0f766e;
+}
+
+.reset-form {
+    margin-top: 0.8rem;
+}
